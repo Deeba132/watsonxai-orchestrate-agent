@@ -1,0 +1,56 @@
+openapi: 3.0.0
+info:
+   title: SerpApi Google Patents
+   version: 1.0.0
+servers:
+   - url: https://serpapi.com
+paths: 
+  /search.json:
+     get: 
+       summary: Search Google Patents via SerpApi
+       parameters:
+          - name: engine
+            in: query
+            required: true
+            schema:
+                type: string
+                example: google_patents
+          - name: q
+            in: query
+            required: true
+            schema:
+                type: string
+                example: blockchain consensus mechanism
+          - name: api_key
+            in: query
+            required: true
+            schema:
+               type: string
+               example: ac5c4544fc9e13c0e636d2cedd7be0f5dd5803fcc456b72e382911e346db1221
+          - name: num
+            in: query
+            required: false
+            schema:
+               type: integer
+               example: 10
+      responses:
+         "200":
+             description: Successful patent search
+             content:
+                application/json:
+                   schema:
+                     type: object
+                     properties:
+                       organic_results:
+                          type: array
+                          items: 
+                             type: object
+                             properties: 
+                                title: 
+                                  type: string
+                                publication_number:
+                                  type: string
+                                snippet:
+                                  type: string
+                                patent_link:
+                                  type: string
