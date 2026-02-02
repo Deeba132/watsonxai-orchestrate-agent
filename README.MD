@@ -32,16 +32,18 @@ flowchart TD
     D --> E[Agent Output: Natural Language Response]
 ```
 
-## Repository Structure
+## 📁 Repository Structure
 
+```text
 watsonxai-orchestrate-agent/
 │
-├── tool.yaml # YAML definition for custom tool with open API
-├── flow.py # Python code block logic
-├── sample_input.csv # Example input data
-├── README.md # Project documentation
+├── README.md               # Project documentation
+├── tool.yaml               # YAML definition for custom tool (SerpApi Patent Search)
+├── flow.py                 # Python code block logic for data flow
+├── sample_input.csv        # Example input data for testing
 └── docs/
-└── architecture.png # Optional visual diagram
+    └── architecture.png    # Architecture diagram (workflow visualization)
+```
 
 ## How It Works
 
