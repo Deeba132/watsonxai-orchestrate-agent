@@ -31,3 +31,65 @@ flowchart TD
     C --> D[Generative Prompt Node: Summarize Findings]
     D --> E[Agent Output: Natural Language Response]
 ```
+
+## Repository Structure
+
+watsonxai-orchestrate-agent/
+│
+├── tool.yaml # YAML definition for custom tool with open API
+├── flow.py # Python code block logic
+├── sample_input.csv # Example input data
+├── README.md # Project documentation
+└── docs/
+└── architecture.png # Optional visual diagram
+
+## How It Works
+
+1. User provides a query (e.g., "Search for patents on solar efficiency").
+
+2. The YAML tool calls SerpApi to fetch patent data.
+
+3. The Python flow node processes and formats the results.
+
+4. The Generative Prompt node summarizes the findings using watsonx.ai..
+
+5. The agent returns a natural language response with insights.
+
+## 🎯 Use Cases
+
+- Patent landscape analysis
+
+- Accessibility research automation
+
+- FAQ answering with generative summaries
+
+- Extendable to WhatsApp bots, CLI tools, or browser extensions
+
+## 📽️ Demo
+
+We submitted:
+
+- [PDF documentation](https://drive.google.com/file/d/1INb30evcLgyyPiDbDI-nJ3fr4xS2wEKM/view?usp=sharing)
+
+- [Video demo](https://drive.google.com/file/d/1jVL2sUqy7sAyRLw83RPEwthL3SDAQHso/view?usp=sharing)
+
+## 🧩 Future Enhancements
+
+- Add embeddings + vector database for semantic search
+
+- Deploy agent as an API endpoint for external apps
+
+- Extend to multiple domains (legal, healthcare, accessibility)
+
+## 🙌 Credits
+
+Built by Team [The DataMind Squad] during the IBM AI Demystified Hackathon.
+
+Research Agent design, Built Search Google Patents via SerpApi 2 tool, and Python flow: Deeba
+
+Additional agents: [Tshepo Nchabeleng](https://www.linkedin.com/in/tshepo-nchabeleng-3b4807348/)
+
+AI Agent Architect track: [Abdul Razak Bilal](https://www.linkedin.com/in/abdul-razak-bilal/)
+
+AI Developer Tools track: [Aleena Azeem](https://www.linkedin.com/in/aleena-azeem/)
+[Kanishk Goel]()
