@@ -93,5 +93,4 @@ Additional agents: [Tshepo Nchabeleng](https://www.linkedin.com/in/tshepo-nchabe
 
 AI Agent Architect track: [Abdul Razak Bilal](https://www.linkedin.com/in/abdul-razak-bilal/)
 
-AI Developer Tools track: [Aleena Azeem](https://www.linkedin.com/in/aleena-azeem/)
-[Kanishk Goel]()
+AI Developer Tools track: [Aleena Azeem](https://www.linkedin.com/in/aleena-azeem/), [Kanishk Goel]()
