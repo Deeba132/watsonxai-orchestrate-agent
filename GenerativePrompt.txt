@@ -1,0 +1,18 @@
+#generative prompt takes in System prompt and User prompt System prompt provides input 
+System Prompt:
+You are a patent analyst. Summarize the following patent information in 2-3 sentences, focusing on the main innovation and applications:
+
+{self.input.value}
+
+
+# the user prompt configures and provides output
+
+User Prompt:
+
+Return this exact format:
+
+{self.input.value}
+
+Do not summarize or rephrase. Return the text exactly as provided above.
+
+Provide only the summary, no additional commentary.
